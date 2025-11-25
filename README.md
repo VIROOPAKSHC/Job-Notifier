@@ -1,0 +1,2 @@
+# CrewAI Job Notifier
+
