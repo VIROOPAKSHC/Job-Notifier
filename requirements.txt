@@ -1,0 +1,15 @@
+playwright
+google-genai
+langchain
+
+asyncio
+
+# For CLI
+tabulate
+
+# Database (included in Python standard library)
+# sqlite3 - built-in
+
+# Optional: For enhanced features
+pandas  # For data analysis
+python-dotenv  # For environment variables
